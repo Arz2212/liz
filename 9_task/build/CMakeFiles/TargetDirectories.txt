@@ -1,0 +1,4 @@
+/home/arz/tec_prog_liz/9_task/build/CMakeFiles/BSTTests.dir
+/home/arz/tec_prog_liz/9_task/build/CMakeFiles/benchmark.dir
+/home/arz/tec_prog_liz/9_task/build/CMakeFiles/edit_cache.dir
+/home/arz/tec_prog_liz/9_task/build/CMakeFiles/rebuild_cache.dir

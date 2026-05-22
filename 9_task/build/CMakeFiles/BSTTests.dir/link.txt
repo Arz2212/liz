@@ -1,0 +1,1 @@
+/usr/bin/c++  -O2 -O3 -DNDEBUG -Wl,--dependency-file=CMakeFiles/BSTTests.dir/link.d CMakeFiles/BSTTests.dir/BSTTests.cpp.o -o BSTTests
